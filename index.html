@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retro Pong</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Retro Pong</h1>
+
+  <div class="scoreboard">
+    <div>Left Player: <span id="leftScore">0</span></div>
+    <div>Right Player: <span id="rightScore">0</span></div>
+  </div>
+
+  <div class="controls">
+    <p>Left Player: W / S</p>
+    <p>Right Player: ↑ / ↓</p>
+  </div>
+
+  <div id="gameBoard">
+    <div id="leftPaddle" class="paddle"></div>
+    <div id="rightPaddle" class="paddle"></div>
+    <div id="ball"></div>
+  </div>
+
+  <div class="buttons">
+    <button onclick="startGame()">Start Game</button>
+    <button onclick="resetGame()">Reset Game</button>
+  </div>
+
+  <p id="message"></p>
+
+  <script src="app.js"></script>
+</body>
+</html>

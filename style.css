@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  font-size: 24px;
+  margin: 20px 0 10px;
+}
+
+.controls {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+#gameBoard {
+  width: 800px;
+  height: 400px;
+  background-color: #111;
+  border: 3px solid white;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.paddle {
+  width: 15px;
+  height: 80px;
+  background-color: white;
+  position: absolute;
+}
+
+#leftPaddle {
+  left: 10px;
+  top: 160px;
+}
+
+#rightPaddle {
+  right: 10px;
+  top: 160px;
+}
+
+#ball {
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  border-radius: 50%;
+  position: absolute;
+  left: 390px;
+  top: 190px;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 18px;
+  margin: 0 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#message {
+  font-size: 24px;
+  margin-top: 20px;
+  min-height: 30px;
+}
